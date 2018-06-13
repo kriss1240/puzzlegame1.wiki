@@ -20,13 +20,9 @@ Restrict the MainActivity’s orientation to portrait before we go any further. 
 
 Split the Image in Pieces
 
-We will start by loading an image on the screen and split it into several rectangular pieces.
+Resize it to something smaller, like 683 x 1024 px. Now copy and paste it into the res/drawable folder in your project. Rename it to like photo.jpg.
 
-Resize it to something smaller, like 683 x 1024 px. Now copy and paste it into the res/drawable folder in your project. Also rename it to something simpler, like photo.jpg.
-
-Now open the main_activity.xml layout file, from the res/layout folder, and, using the Design tab, select and delete the Hello World! TextView. Next, drag an ImageView into the centre of the layout and, when prompted, select the photo we added earlier to be loaded into it. Set the ImageView constraints to 8dp to all the sides of the layout, the layout_weight and layout_height to match_constraint and the scaleType to centerCrop (this way the image will be cropped to fill all the available space). This is what you should see right now if you run the app:
-
-Next is the XML code for the layout, in case something goes wrong. 
+Now open the main_activity.xml layout file, from the res/layout folder, and, using the Design tab, select and delete the Hello World! TextView. Next, drag an ImageView into the centre of the layout and, when prompted. Set the ImageView constraints to 8dp to all the sides of the layout, the layout_weight and layout_height to match_constraint and the scaleType to centerCrop
 
 <?xml version="1.0" encoding="utf-8"?>
 <android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -55,7 +51,7 @@ Next is the XML code for the layout, in case something goes wrong.
         app:srcCompat="@drawable/photo" />
 </android.support.constraint.ConstraintLayout>
 
-Open the MainActivity.java file and add the following code:
+Open the MainActivity.java
 
 public class MainActivity extends AppCompatActivity {
     ArrayList<Bitmap> pieces;
