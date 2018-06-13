@@ -3,7 +3,7 @@ Project Setup
 
 
 
-Restrict the MainActivity’s orientation to portrait before we go any further. Open the AndroidManifest.xml file and add this restriction like below:
+Open the AndroidManifest.xml file and add this restriction like below:
 
 <?xml version="1.0" encoding="utf-8"?>
 <manifest
